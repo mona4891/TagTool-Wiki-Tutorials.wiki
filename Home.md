@@ -1,5 +1,5 @@
 Welcome to the TagTool-Wiki-Tutorials wiki!
-*### Project Documentation
+### Project Documentation
 * [Introduction](Home)
 * **Getting Started** (Category)
   * [Installation Guide](Installation)
